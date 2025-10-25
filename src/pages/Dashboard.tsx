@@ -39,9 +39,10 @@ const Dashboard = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="flex flex-col h-screen bg-background overflow-hidden">
       <Navbar />
-      <main className="container mx-auto p-6 space-y-8">
+      <main className="flex-1 overflow-y-auto">
+        <div className="container mx-auto p-6 space-y-8">
         <div>
           <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
             Dashboard
@@ -130,6 +131,7 @@ const Dashboard = () => {
               </div>
             </CardContent>
           </Card>
+        </div>
         </div>
       </main>
     </div>
